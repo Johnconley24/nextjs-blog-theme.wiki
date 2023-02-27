@@ -1,3 +1,3 @@
-[Focusing](https://my.desktopnexus.com/johnconley24/) on sexual performance can lead to anxiety.
+Focusing on sexual performance can lead to anxiety.
 
-[Tadalafil](https://www.ultrapharmrx.com/)
+[Cialis Vs Viagra](https://www.ultrapharmrx.com/)
